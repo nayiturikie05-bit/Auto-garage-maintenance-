@@ -1,0 +1,6 @@
+{
+  "name": "AUTO GARAGE & MAINTENANCE PRO",
+  "description": "International automotive garage and vehicle maintenance management platform under AUTO MOBILE MULTINATIONAL CORPORATION, founded by Nayituriki Emmanuel. Headquartered in Rwanda for global workshops, diagnostics, repairs, spare parts, fleets, and AI-assisted maintenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
